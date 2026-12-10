@@ -1,0 +1,9 @@
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+/build/
+*.o
+*.obj
+*.exe
+a.out
